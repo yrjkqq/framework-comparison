@@ -1,4 +1,4 @@
-import type { BenchmarkReport } from './types.js'
+import type { BenchmarkReport } from './types'
 
 export function generateReport(partial: Omit<BenchmarkReport, 'timestamp'>): BenchmarkReport {
   return {

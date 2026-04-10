@@ -1,4 +1,4 @@
-import type { ReactRenderSummary } from '../types.js'
+import type { ReactRenderSummary } from '../types'
 
 const renderEntries: ReactRenderSummary['entries'] = []
 

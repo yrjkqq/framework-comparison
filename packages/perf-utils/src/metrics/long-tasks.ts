@@ -1,4 +1,4 @@
-import type { LongTasksSummary } from '../types.js'
+import type { LongTasksSummary } from '../types'
 
 export function observeLongTasks(): {
   getSummary: () => LongTasksSummary

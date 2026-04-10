@@ -1,16 +1,16 @@
 // Core metrics
-export { measureINP } from './metrics/inp.js'
-export { measureLCP } from './metrics/lcp.js'
-export { measureFCP } from './metrics/fcp.js'
-export { measureTTFB } from './metrics/ttfb.js'
-export { observeLongTasks } from './metrics/long-tasks.js'
+export { measureINP } from './metrics/inp'
+export { measureLCP } from './metrics/lcp'
+export { measureFCP } from './metrics/fcp'
+export { measureTTFB } from './metrics/ttfb'
+export { observeLongTasks } from './metrics/long-tasks'
 
 // React integration
-export { onRenderCallback, getRenderSummary, resetRenderSummary } from './react/profiler.js'
-export { PerfReporter } from './react/perf-reporter.js'
+export { onRenderCallback, getRenderSummary, resetRenderSummary } from './react/profiler'
+export { PerfReporter } from './react/perf-reporter'
 
 // Report
-export { generateReport, formatReportAsJSON } from './report.js'
+export { generateReport, formatReportAsJSON } from './report'
 
 // Types
 export type {
@@ -20,4 +20,4 @@ export type {
   LongTasksSummary,
   ReactRenderSummary,
   BenchmarkReport,
-} from './types.js'
+} from './types'

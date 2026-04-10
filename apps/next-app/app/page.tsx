@@ -1,13 +1,18 @@
+import { AppLayout } from '@repo/ui'
+
+const navItems = [
+  { label: 'Home', href: '/', isActive: true },
+  { label: 'Employees', href: '/employees' },
+  { label: 'Dashboard', href: '/dashboard' },
+]
+
 export default function Home() {
   return (
-    <div>
-      <h1>Next.js App Router</h1>
-      <p>Port 3002 — Framework Comparison</p>
-      <nav>
-        <a href="/employees">Employees</a>
-        {' | '}
-        <a href="/dashboard">Dashboard</a>
-      </nav>
-    </div>
+    <AppLayout navItems={navItems} appName="Framework Comparison" frameworkLabel="Next.js App Router">
+      <div>
+        <h2 className="text-2xl font-bold mb-4">Welcome</h2>
+        <p className="text-muted-foreground">Select a page from the sidebar to begin.</p>
+      </div>
+    </AppLayout>
   )
 }

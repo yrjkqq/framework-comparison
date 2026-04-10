@@ -1,5 +1,5 @@
 import { onINP } from 'web-vitals'
-import type { MetricEntry, MetricCallback } from '../types.js'
+import type { MetricEntry, MetricCallback } from '../types'
 
 export function measureINP(callback: MetricCallback): void {
   onINP((metric) => {

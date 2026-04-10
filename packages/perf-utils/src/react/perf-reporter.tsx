@@ -1,12 +1,12 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { measureINP } from '../metrics/inp.js'
-import { measureLCP } from '../metrics/lcp.js'
-import { measureFCP } from '../metrics/fcp.js'
-import { measureTTFB } from '../metrics/ttfb.js'
-import { observeLongTasks } from '../metrics/long-tasks.js'
-import type { MetricEntry } from '../types.js'
+import { measureINP } from '../metrics/inp'
+import { measureLCP } from '../metrics/lcp'
+import { measureFCP } from '../metrics/fcp'
+import { measureTTFB } from '../metrics/ttfb'
+import { observeLongTasks } from '../metrics/long-tasks'
+import type { MetricEntry } from '../types'
 
 interface PerfReporterProps {
   /** Whether to show the floating overlay in dev mode */

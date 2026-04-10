@@ -92,7 +92,7 @@ TanStack Start 当前处于 **Release Candidate** 阶段，尚未发布正式 v1
 **考察点**：
 - 验证路由切换时全局 Layout（侧边栏/顶部导航）的**状态保留**情况
 - Pages Router 的 Layout 重渲染痛点 vs App Router 嵌套布局 vs TanStack Router 嵌套路由
-- Next.js 16 的 `<Activity />` 组件对 Layout 状态保持的影响
+- React 19.2 的 `<Activity />` 原语（类似 Vue `<keep-alive>`，隐藏 UI 时保持状态）对 Layout 状态保持的影响——三个框架均可使用
 
 ### 4.2 `/employees` (性能优化靶场：长列表与表单交互)
 
@@ -213,15 +213,31 @@ TanStack Start 当前处于 **Release Candidate** 阶段，尚未发布正式 v1
 - 支持 `?delay=<ms>` 查询参数模拟网络延迟
 - 使用 `@faker-js/faker` 生成一致性伪数据（固定 seed）
 
-### 6.2 `packages/ui` (共享组件库)
+### 6.2 `packages/ui` (共享组件库 — Shadcn UI)
 
-基于 Tailwind CSS 4 + Shadcn UI 的共享组件，至少包含：
-- `Layout`（侧边栏 + 主内容区）
-- `EmployeeList`（纯展示组件，接收 data prop）
-- `EmployeeForm`（受控表单组件）
-- `DashboardCard`（数据区块容器，含时间戳显示）
-- `Button`, `Input`, `Badge` 等基础组件
-- `PerfOverlay`（开发时浮窗，实时显示 INP/Long Tasks 计数）
+以 **Shadcn UI** 作为基础设计系统，搭配 Tailwind CSS 4。Shadcn 采用"复制到本地"模式（非 npm 依赖），组件源码完全可控，适合 Monorepo 共享。
+
+**Shadcn 基础组件（直接使用）**：
+- `Button`, `Input`, `Label`, `Badge`, `Separator`
+- `Table` (用于员工列表的表格展示)
+- `Card`, `CardHeader`, `CardContent`, `CardFooter` (Dashboard 区块容器)
+- `Sheet` / `Sidebar` (全局导航侧边栏)
+- `Tabs` (Dashboard 数据区块切换)
+- `Skeleton` (加载态占位)
+
+**业务组件（基于 Shadcn 封装）**：
+- `AppLayout` — 侧边栏 + 主内容区，基于 Shadcn `Sidebar`
+- `EmployeeList` — 纯展示组件，基于 Shadcn `Table`，接收 data prop
+- `EmployeeForm` — 受控表单，基于 Shadcn `Input` / `Label` / `Button`
+- `DashboardCard` — 数据区块容器，基于 Shadcn `Card`，**内置 `generatedAt` 时间戳显示**
+- `PerfOverlay` — 开发时浮窗，实时显示 INP / Long Tasks 计数（自研，非 Shadcn）
+
+**初始化方式**：
+```bash
+cd packages/ui
+npx shadcn@latest init
+npx shadcn@latest add button input label badge card table sidebar skeleton tabs separator
+```
 
 ### 6.3 `packages/perf-utils` (性能度量工具集)
 

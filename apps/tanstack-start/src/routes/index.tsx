@@ -1,19 +1,29 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link, useRouterState } from '@tanstack/react-router'
+import { AppLayout } from '@repo/ui'
 
 export const Route = createFileRoute('/')({
   component: Home,
 })
 
+const navItems = [
+  { label: 'Home', href: '/' },
+  { label: 'Employees', href: '/employees' },
+  { label: 'Dashboard', href: '/dashboard' },
+]
+
 function Home() {
+  const routerState = useRouterState()
   return (
-    <div>
-      <h1>TanStack Start</h1>
-      <p>Port 3003 — Framework Comparison</p>
-      <nav>
-        <a href="/employees">Employees</a>
-        {' | '}
-        <a href="/dashboard">Dashboard</a>
-      </nav>
-    </div>
+    <AppLayout 
+      navItems={navItems.map(item => ({...item, isActive: routerState.location.pathname === item.href}))} 
+      appName="Framework Comparison" 
+      frameworkLabel="TanStack Start"
+      renderLink={(props) => <Link to={props.href} className={props.className}>{props.children}</Link>}
+    >
+      <div>
+        <h2 className="text-2xl font-bold mb-4">Welcome</h2>
+        <p className="text-muted-foreground">Select a page from the sidebar to begin.</p>
+      </div>
+    </AppLayout>
   )
 }

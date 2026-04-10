@@ -1,0 +1,7 @@
+node_modules
+.next
+.output
+.vinxi
+dist
+.turbo
+pnpm-lock.yaml

@@ -1,4 +1,23 @@
-// @repo/perf-utils - Performance measurement utilities
-// Core metrics and reporter will be added in Phase 1
+// Core metrics
+export { measureINP } from './metrics/inp.js'
+export { measureLCP } from './metrics/lcp.js'
+export { measureFCP } from './metrics/fcp.js'
+export { measureTTFB } from './metrics/ttfb.js'
+export { observeLongTasks } from './metrics/long-tasks.js'
 
-export {}
+// React integration
+export { onRenderCallback, getRenderSummary, resetRenderSummary } from './react/profiler.js'
+export { PerfReporter } from './react/perf-reporter.js'
+
+// Report
+export { generateReport, formatReportAsJSON } from './report.js'
+
+// Types
+export type {
+  MetricEntry,
+  MetricCallback,
+  Percentiles,
+  LongTasksSummary,
+  ReactRenderSummary,
+  BenchmarkReport,
+} from './types.js'

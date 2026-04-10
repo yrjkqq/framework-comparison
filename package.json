@@ -1,0 +1,22 @@
+{
+  "name": "framework-comparison",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "dev:mock": "turbo dev --filter=@repo/mock-server",
+    "dev:pages": "turbo dev --filter=next-pages",
+    "dev:app": "turbo dev --filter=next-app",
+    "dev:tanstack": "turbo dev --filter=tanstack-start",
+    "dev:all": "turbo dev --parallel"
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "pnpm@9.15.4"
+}

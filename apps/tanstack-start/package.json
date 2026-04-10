@@ -1,0 +1,29 @@
+{
+  "name": "tanstack-start",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vinxi dev --port 3003",
+    "build": "vinxi build",
+    "start": "vinxi start",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@tanstack/react-router": "^1.0.0",
+    "@tanstack/react-start": "^1.0.0-rc.0",
+    "@tanstack/react-query": "^5.0.0",
+    "vinxi": "^0.5.0",
+    "@repo/ui": "workspace:*",
+    "@repo/perf-utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@repo/config-typescript": "workspace:*",
+    "@repo/config-eslint": "workspace:*",
+    "typescript": "^5.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

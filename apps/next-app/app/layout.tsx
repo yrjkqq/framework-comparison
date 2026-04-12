@@ -1,4 +1,4 @@
-import '@repo/ui/styles'
+import './globals.css'
 import { PerfOverlay } from '@repo/ui'
 import type { Metadata } from 'next'
 

@@ -7,7 +7,7 @@ export { observeLongTasks } from './metrics/long-tasks'
 
 // React integration
 export { onRenderCallback, getRenderSummary, resetRenderSummary } from './react/profiler'
-export { PerfReporter } from './react/perf-reporter'
+export * from './react/perf-reporter'
 
 // Report
 export { generateReport, formatReportAsJSON } from './report'

@@ -14,6 +14,7 @@ export interface LongTasksSummary {
   count: number
   maxDuration: number
   totalDuration: number
+  tbt: number
   entries: Array<{ duration: number; startTime: number }>
 }
 

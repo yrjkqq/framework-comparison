@@ -1,6 +1,7 @@
 'use client'
 
 import { Badge } from './ui/badge'
+import { Input } from './ui/input'
 import { cn } from '../lib/utils'
 
 export interface EmployeeListItem {
@@ -17,6 +18,8 @@ interface EmployeeListProps {
   employees: EmployeeListItem[]
   selectedId?: string
   onSelect?: (id: string) => void
+  searchQuery?: string
+  onSearchChange?: (value: string) => void
 }
 
 /**
@@ -26,8 +29,8 @@ interface EmployeeListProps {
  */
 function expensiveComputation(timestamp: string): string {
   let result = ''
-  // 1000 iterations of pointless string parsing
-  for (let i = 0; i < 1000; i++) {
+  // 20 iterations of pointless string parsing (Recalibrated for functional baseline)
+  for (let i = 0; i < 20; i++) {
     const date = new Date(timestamp)
     result = date.toLocaleDateString('en-US', {
       weekday: 'long',
@@ -39,15 +42,28 @@ function expensiveComputation(timestamp: string): string {
   return result
 }
 
-export function EmployeeList({ employees, selectedId, onSelect }: EmployeeListProps) {
+export function EmployeeList({ employees, selectedId, onSelect, searchQuery, onSearchChange }: EmployeeListProps) {
   return (
-    <div className="space-y-1 overflow-auto h-[calc(100vh-8rem)]">
-      <div className="text-sm text-muted-foreground mb-2 px-2">
-        {employees.length} employees
+    <div className="space-y-4 flex flex-col h-[calc(100vh-8rem)]">
+      <div className="px-2 space-y-2">
+        <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          Search Employees
+        </label>
+        <Input
+          placeholder="Type to filter..."
+          value={searchQuery}
+          onChange={(e) => onSearchChange?.(e.target.value)}
+          className="bg-muted/50"
+        />
+        <div className="text-sm text-muted-foreground">
+          {employees.length} employees
+        </div>
       </div>
+      <div className="space-y-1 overflow-auto flex-1 pr-2">
       {employees.map((emp) => {
-        // Intentionally call expensive computation on every render
-        const _formattedDate = expensiveComputation(new Date().toISOString())
+        // Intentionally call expensive computation on every render on the client only,
+        // otherwise Node.js SSR will completely lock up on 5,000,000 toLocaleDateString calls.
+        const _formattedDate = typeof window !== 'undefined' ? expensiveComputation(new Date().toISOString()) : ''
 
         return (
           <button
@@ -77,6 +93,7 @@ export function EmployeeList({ employees, selectedId, onSelect }: EmployeeListPr
           </button>
         )
       })}
+      </div>
     </div>
   )
 }

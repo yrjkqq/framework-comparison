@@ -1,20 +1,16 @@
-'use client'
-
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
 import { AppLayout } from '@repo/ui'
 
 const navItems = [
-  { label: 'Home', href: '/' },
+  { label: 'Home', href: '/', isActive: true },
   { label: 'Employees', href: '/employees' },
   { label: 'Dashboard', href: '/dashboard' },
 ]
 
 export default function Home() {
-  const pathname = usePathname()
   return (
     <AppLayout 
-      navItems={navItems.map(item => ({ ...item, isActive: pathname === item.href }))} 
+      navItems={navItems} 
       appName="Framework Comparison" 
       frameworkLabel="Next.js App Router"
       renderLink={(props) => <Link href={props.href} className={props.className}>{props.children}</Link>}

@@ -1,7 +1,12 @@
-import { createRootRoute, Outlet, ScrollRestoration } from '@tanstack/react-router'
-import { Meta, Scripts } from '@tanstack/react-start'
+import {
+  createRootRoute,
+  Outlet,
+  ScrollRestoration,
+  HeadContent,
+  Scripts,
+} from '@tanstack/react-router'
 import { PerfOverlay } from '@repo/ui'
-import '@repo/ui/styles'
+import '../index.css'
 
 export const Route = createRootRoute({
   component: RootLayout,
@@ -11,7 +16,7 @@ function RootLayout() {
   return (
     <html lang="en">
       <head>
-        <Meta />
+        <HeadContent />
       </head>
       <body>
         <Outlet />

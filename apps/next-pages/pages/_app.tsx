@@ -1,5 +1,5 @@
 import type { AppProps } from 'next/app'
-import '@repo/ui/styles'
+import '../styles/globals.css'
 import { PerfOverlay } from '@repo/ui'
 
 export default function App({ Component, pageProps }: AppProps) {

@@ -31,9 +31,10 @@ function EmployeesPage() {
   const routerState = useRouterState()
   
   // THE CRITICAL ANTI-PATTERN: State for BOTH components lifted to parent.
-  // Typing in EmployeeForm causes the massive EmployeeList to re-render.
+  // Typing in EmployeeForm or search triggers a re-render of the massive list.
   const [selectedId, setSelectedId] = useState<string>('')
   const [formData, setFormData] = useState<EmployeeFormData>(initialFormData)
+  const [searchQuery, setSearchQuery] = useState('')
 
   const handleFormChange = (field: keyof EmployeeFormData, value: string) => {
     setFormData(prev => ({ ...prev, [field]: value }))
@@ -54,6 +55,10 @@ function EmployeesPage() {
     }
   }
 
+  const filteredEmployees = employees.filter(emp => 
+    `${emp.firstName} ${emp.lastName}`.toLowerCase().includes(searchQuery.toLowerCase())
+  )
+
   return (
     <AppLayout 
       navItems={navItems.map(item => ({...item, isActive: routerState.location.pathname === item.href}))} 
@@ -63,8 +68,13 @@ function EmployeesPage() {
     >
       <div className="flex gap-6 h-full">
         <div className="w-1/2 flex flex-col">
-          <h2 className="text-xl font-bold mb-4">Employees Directory</h2>
-          <EmployeeList employees={employees} selectedId={selectedId} onSelect={handleSelect} />
+          <EmployeeList 
+            employees={filteredEmployees} 
+            selectedId={selectedId} 
+            onSelect={handleSelect}
+            searchQuery={searchQuery}
+            onSearchChange={setSearchQuery}
+          />
         </div>
         <div className="w-1/2 flex flex-col">
           <h2 className="text-xl font-bold mb-4">Edit Employee</h2>

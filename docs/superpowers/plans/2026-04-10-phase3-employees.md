@@ -137,26 +137,36 @@ cd /Users/y/Documents/code/demo
 pnpm dev
 ```
 
-- [ ] **Step 2: Record baseline for each app**
-
+- [ ] **Step 2: Record baseline for each app (Dual-Phase Protocol)**
+ 
 For EACH app (ports 3001, 3002, 3003):
-1. Open Chrome, navigate to `/employees`
-2. Open DevTools → Performance tab
-3. Enable **4x CPU slowdown** in Performance settings
-4. Click Record
-5. In the search/filter input on the form, type "John Smith" quickly (10 keystrokes)
-6. Stop recording
-7. Note: INP value, Long Task count, longest Long Task duration, total blocking time
-8. Take screenshots of:
-   - Flame chart showing the Long Tasks
-   - React Profiler showing render counts
-9. Save data as `docs/benchmarks/<app>-employees-phase1.json`
+1. Open Chrome, navigate to the **Home page (/)**.
+2. Open DevTools → Performance tab.
+3. Enable **4x CPU slowdown** in Performance settings.
+4. Click **Record**.
 
+**Phase A: Navigation Transition**
+- Click **"Employees"** in the sidebar.
+- Wait for the list to fully render and the TBT monitor to stabilize.
+
+**Phase B: Input Interaction**
+- In the **Search** input on the left, type "John Smith" quickly (10 keystrokes).
+
+5. Stop recording.
+6. **Analyze the recording:**
+   - **Transition Duration**: In the flame chart, measure from the `click` event on the sidebar link to the first green `paint` event of the employee list.
+   - **Transition TBT**: Sum of all blocking portions (>50ms) of long tasks occurring between the click and the stable render.
+   - **Hydration TBT**: (Specifically for SSR/Next.js) Blocking time attributed to the `hydrateRoot` or `commit` phase after navigation.
+   - **INP (Typing)**: Check the Interaction to Next Paint value for the 10 keystrokes in Phase B.
+   - **Long Task Count**: Total number of long tasks (>50ms) during both phases.
+7. Save data as `docs/benchmarks/<app>-employees-stage1.json`
+ 
 - [ ] **Step 3: Commit benchmark data**
-
+ 
 ```bash
+export PATH="/opt/homebrew/bin:$PATH"
 git add docs/benchmarks/
-git commit -m "perf: stage 1 baseline benchmark data for /employees across all three apps"
+git commit -m "perf: stage 1 baseline benchmark data including transition and typing metrics"
 ```
 
 ---
@@ -183,11 +193,19 @@ After optimization, re-record benchmarks (same protocol as Task 5) → save as `
 
 **For ALL three apps:**
 
-1. Enable React Compiler:
-   - Next.js apps: uncomment `experimental: { reactCompiler: true }` in `next.config.ts`
-   - TanStack Start: add `babel-plugin-react-compiler` to `vite.config.ts` react plugin options
-2. **Remove** all `React.memo` wrappers (keep virtual scrolling)
-3. Observe: does Compiler achieve equivalent or better results?
+1. **Setup React Compiler:**
+   - Install dependencies: `pnpm add -D babel-plugin-react-compiler --filter next-pages --filter next-app --filter tanstack-start`
+   - **Next.js Apps:** Update `next.config.ts` to include `experimental: { reactCompiler: true }`.
+   - **TanStack Start:** Update `vite.config.ts` react plugin to include the compiler:
+     ```ts
+     react({
+       babel: {
+         plugins: [["babel-plugin-react-compiler", { target: "19" }]],
+       },
+     })
+     ```
+2. **Standardize Code:** Remove all manual `React.memo` and `useMemo`/`useCallback` wrappers added in Stage 2.
+3. Observe: Does the Compiler achieve equivalent or better results than manual optimization?
 4. Re-record benchmarks → save as `*-phase3.json`
 
 ---
@@ -205,7 +223,7 @@ After optimization, re-record benchmarks (same protocol as Task 5) → save as `
 ## Task 9: Generate Comparison Report
 
 Create `docs/benchmarks/COMPARISON.md` with:
-- Table: rows = metrics (INP p75, Long Tasks count, max Long Task, React render count), columns = app × stage
-- Key findings and analysis
-- Embedded screenshots (copy to docs/benchmarks/ first)
-- Conclusion: which framework + optimization combo is best for this scenario
+- Table: rows = metrics (Transition Duration, Transition TBT, INP p75, Long Tasks count, max Long Task), columns = app × stage
+- Analysis: How do framework navigation patterns (RSC vs Client Loading) affect the baseline transition?
+- Analysis: How does virtual scrolling affect initial transition vs. interactive typing?
+- Embedded screenshots and conclusion on the most effective optimization path.

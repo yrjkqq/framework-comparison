@@ -10,17 +10,19 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "next": "^16.2.0",
+    "@repo/perf-utils": "workspace:*",
     "@repo/ui": "workspace:*",
-    "@repo/perf-utils": "workspace:*"
+    "next": "^16.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
-    "@repo/config-typescript": "workspace:*",
     "@repo/config-eslint": "workspace:*",
-    "typescript": "^5.0.0",
+    "@repo/config-typescript": "workspace:*",
+    "@tailwindcss/postcss": "^4.2.2",
     "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0"
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.0.0"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "project": "tanstack-start",
+  "timestamp": "2026-04-18T09:02:57.732Z",
+  "ttfb": 225,
+  "loadTime": 495,
+  "domNodes": 389,
+  "jsHeapUsedSize": 13356744,
+  "layoutDuration": 0.026551,
+  "recalcStyleDuration": 0.012473
+}

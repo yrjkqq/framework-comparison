@@ -42,6 +42,12 @@ Task 1: Code Review and Commit
 Task 2: Final Polish (Optional)
 - Conduct any final manual QA on different devices or network speeds.
 
+[x] Phase 5: Automated E2E & Benchmarking
+- Configured Playwright inside \`apps/e2e\`.
+- Added automated functional tests for global navigation layout and \`/dashboard\` cache logic.
+- Implemented CDPSession benchmarking to automatically record load times across three frameworks.
+- Results stored in \`docs/benchmarks/\` as JSON.
+
 4. RUNNING THE PROJECT
 ---------------------------------------------------------
 Local Dev:

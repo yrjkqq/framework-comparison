@@ -1,0 +1,10 @@
+{
+  "project": "next-app",
+  "timestamp": "2026-04-18T09:02:58.796Z",
+  "ttfb": 243,
+  "loadTime": 1601,
+  "domNodes": 565,
+  "jsHeapUsedSize": 12594068,
+  "layoutDuration": 0.037208,
+  "recalcStyleDuration": 0.023442
+}

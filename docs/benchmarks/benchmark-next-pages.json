@@ -1,0 +1,10 @@
+{
+  "project": "next-pages",
+  "timestamp": "2026-04-18T09:02:58.203Z",
+  "ttfb": 390,
+  "loadTime": 838,
+  "domNodes": 487,
+  "jsHeapUsedSize": 11465712,
+  "layoutDuration": 0.029956,
+  "recalcStyleDuration": 0.012645
+}

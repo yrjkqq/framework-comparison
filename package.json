@@ -9,7 +9,8 @@
     "dev:pages": "turbo dev --filter=next-pages",
     "dev:app": "turbo dev --filter=next-app",
     "dev:tanstack": "turbo dev --filter=tanstack-start",
-    "dev:all": "turbo dev --parallel"
+    "dev:all": "turbo dev --parallel",
+    "test:e2e": "turbo test:e2e"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.2",

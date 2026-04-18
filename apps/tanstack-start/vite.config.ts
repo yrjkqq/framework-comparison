@@ -14,7 +14,11 @@ export default defineConfig({
       appDirectory: 'src',
     }),
     tsconfigPaths(),
-    react(),
+    react({
+      babel: {
+        plugins: [['babel-plugin-react-compiler', { target: '19' }]],
+      },
+    }),
   ],
   ssr: {
     noExternal: ['@repo/ui', '@repo/perf-utils'],

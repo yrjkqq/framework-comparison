@@ -1,0 +1,68 @@
+[
+  {
+    "id": "infra-01",
+    "title": "Monorepo Infrastructure",
+    "description": "Initialize pnpm workspace, turborepo, and empty child applications.",
+    "status": "completed"
+  },
+  {
+    "id": "infra-02",
+    "title": "Shared UI Library",
+    "description": "Implement @repo/ui with Tailwind CSS 4 and Shadcn components (AppLayout, DashboardCard, Skeletons, etc.).",
+    "status": "completed"
+  },
+  {
+    "id": "infra-03",
+    "title": "Shared API Server",
+    "description": "Implement @repo/mock-server using Hono to provide consistent data endpoints for testing.",
+    "status": "completed"
+  },
+  {
+    "id": "infra-04",
+    "title": "Performance Utilities",
+    "description": "Implement @repo/perf-utils for INP, Long Task, and React render metric collection.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-01",
+    "title": "/ (Home Navigation)",
+    "description": "Implement the core navigation layout across apps. Refactored to use a persistent Global Layout pattern (NavShell) in Next.js App Router for zero layout shifts during transition.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-02",
+    "title": "/dashboard (Cache Benchmark)",
+    "description": "Implement the caching comparison block architecture across Next.js Pages (No cache), Next.js App Router (Explicit 'use cache'), and TanStack Start (Query cache). Implemented data invalidation mechanisms for each.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-03",
+    "title": "Instant Loading States",
+    "description": "Implement granular loading.tsx skeletons for Home, Employees, and Dashboard to support prefetching and streaming in production.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-04",
+    "title": "/employees (Performance Lab) - Baseline",
+    "description": "Implement the flawed baseline version of the employees list and form to intentionally cause main thread blocking and React render bottlenecks.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-05",
+    "title": "/employees - Manual Optimization",
+    "description": "Apply React.memo, useTransition, and TanStack Virtual to manually optimize the baseline bottlenecks.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-06",
+    "title": "/employees - React Compiler Test",
+    "description": "Enable React Compiler on the baseline code (without manual memoization) to compare the automated optimization results against the manual approach.",
+    "status": "completed"
+  },
+  {
+    "id": "feature-07",
+    "title": "Benchmark Data Collection",
+    "description": "Record and finalize the performance and rendering benchmark JSON reports across the different optimization phases.",
+    "status": "completed"
+  }
+]

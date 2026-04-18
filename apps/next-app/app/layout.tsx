@@ -1,5 +1,7 @@
+import { Suspense } from 'react'
 import './globals.css'
 import { PerfOverlay } from '@repo/ui'
+import { NavShell } from './components/nav-shell'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -10,8 +12,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className="antialiased">
-        {children}
-        <PerfOverlay showOverlay={process.env.NODE_ENV === 'development'} />
+        <NavShell>
+          {children}
+        </NavShell>
+
+        <Suspense fallback={null}>
+          <PerfOverlay showOverlay={process.env.NODE_ENV === 'development'} />
+        </Suspense>
       </body>
     </html>
   )

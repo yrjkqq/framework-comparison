@@ -1,0 +1,859 @@
+
+> framework-comparison@ dev:all /Users/y/Documents/code/demo
+> turbo dev --parallel
+
+ WARNING  --parallel is deprecated and will be removed in a future major version. Instead, define task behavior in your turbo.json task definitions using `persistent` and `with`.
+• turbo 2.9.6
+
+   • Packages in scope: @repo/config-eslint, @repo/config-typescript, @repo/mock-server, @repo/perf-utils, @repo/ui, next-app, next-pages, tanstack-start
+   • Running dev in 8 packages
+   • Remote caching disabled
+
+@repo/mock-server:dev: cache bypass, force executing d7bbea3a97f19de5
+next-app:dev: cache bypass, force executing fa9644dbcf04e871
+next-pages:dev: cache bypass, force executing e6d5825729f9d302
+tanstack-start:dev: cache bypass, force executing 7cd40b9fd5a79656
+@repo/mock-server:dev: 
+@repo/mock-server:dev: > @repo/mock-server@0.1.0 dev /Users/y/Documents/code/demo/packages/mock-server
+@repo/mock-server:dev: > tsx watch src/index.ts
+@repo/mock-server:dev: 
+tanstack-start:dev: 
+tanstack-start:dev: > tanstack-start@0.1.0 dev /Users/y/Documents/code/demo/apps/tanstack-start
+tanstack-start:dev: > vite dev --port 3003
+tanstack-start:dev: 
+next-pages:dev: 
+next-pages:dev: > next-pages@0.1.0 dev /Users/y/Documents/code/demo/apps/next-pages
+next-pages:dev: > next dev --port 3001
+next-pages:dev: 
+next-app:dev: 
+next-app:dev: > next-app@0.1.0 dev /Users/y/Documents/code/demo/apps/next-app
+next-app:dev: > next dev --port 3002
+next-app:dev: 
+next-pages:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-pages:dev: - Local:         http://localhost:3001
+next-pages:dev: - Network:       http://192.168.0.103:3001
+next-pages:dev: ✓ Ready in 353ms
+next-pages:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-pages:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-pages:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-pages:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-pages:dev:  Detected additional lockfiles: 
+next-pages:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-pages:dev: 
+next-app:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-app:dev: - Local:         http://localhost:3002
+next-app:dev: - Network:       http://192.168.0.103:3002
+next-app:dev: ✓ Ready in 361ms
+next-app:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-app:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-app:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-app:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-app:dev:  Detected additional lockfiles: 
+next-app:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-app:dev: 
+@repo/mock-server:dev: 
+@repo/mock-server:dev: 🚀 Mock API server running at http://localhost:4000
+@repo/mock-server:dev: 
+@repo/mock-server:dev:   Endpoints:
+@repo/mock-server:dev:     GET  http://localhost:4000/api/employees
+@repo/mock-server:dev:     GET  http://localhost:4000/api/employees/:id
+@repo/mock-server:dev:     PUT  http://localhost:4000/api/employees/:id
+@repo/mock-server:dev:     GET  http://localhost:4000/api/stats/total-visits
+@repo/mock-server:dev:     GET  http://localhost:4000/api/stats/user-activity
+@repo/mock-server:dev:     POST http://localhost:4000/api/stats/refresh
+@repo/mock-server:dev: 
+@repo/mock-server:dev:   Options:
+@repo/mock-server:dev:     ?delay=<ms>  Add artificial delay to any GET endpoint
+@repo/mock-server:dev: 
+next-pages:dev: 
+tanstack-start:dev: 
+tanstack-start:dev:   VITE v7.3.2  ready in 844 ms
+tanstack-start:dev: 
+tanstack-start:dev:   ➜  Local:   http://localhost:3003/
+tanstack-start:dev:   ➜  Network: use --host to expose
+next-app:dev: 
+tanstack-start:dev: [vite] connected.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 200 in 599ms (next.js: 509ms, application-code: 90ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+next-app:dev:  GET /employees 200 in 649ms (next.js: 241ms, application-code: 407ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 10ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+next-app:dev:  GET /employees 200 in 172ms (next.js: 11ms, application-code: 161ms)
+next-app:dev:  GET / 200 in 77ms (next.js: 41ms, application-code: 36ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+next-app:dev:  GET /employees 200 in 105ms (next.js: 5ms, application-code: 100ms)
+next-app:dev:  GET / 200 in 27ms (next.js: 8ms, application-code: 19ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+next-app:dev:  GET /employees 200 in 105ms (next.js: 5ms, application-code: 100ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 200 in 135ms (next.js: 10ms, application-code: 125ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 304 in 85ms (next.js: 6ms, application-code: 79ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+next-pages:dev:  GET /_next/data/development/employees.json 200 in 79ms (next.js: 8ms, application-code: 72ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 304 in 95ms (next.js: 16ms, application-code: 79ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+next-app:dev:  GET /employees 200 in 167ms (next.js: 7ms, application-code: 159ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: 3:52:14 PM [vite] (client) hmr update /src/index.css, /@fs/Users/y/Documents/code/demo/packages/ui/src/components/employee-list.tsx
+tanstack-start:dev: 3:52:14 PM [vite] (ssr) page reload /Users/y/Documents/code/demo/packages/ui/src/components/employee-list.tsx
+tanstack-start:dev: [vite] program reload
+next-pages:dev: ✓ Compiled in 890ms
+next-app:dev: ✓ Compiled in 909ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 200 in 136ms (next.js: 51ms, application-code: 84ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+next-app:dev:  GET /employees 200 in 111ms (next.js: 6ms, application-code: 105ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 2ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+next-pages:dev: ✓ Compiled in 433ms
+next-app:dev: ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+next-app:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-app:dev: - Local:         http://localhost:3002
+next-app:dev: - Network:       http://192.168.0.103:3002
+next-app:dev: ✓ Ready in 383ms
+next-app:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-app:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-app:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-app:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-app:dev:  Detected additional lockfiles: 
+next-app:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-app:dev: 
+next-app:dev: - Cache Components enabled
+next-app:dev: 
+next-app:dev: ⨯ ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14
+next-app:dev: Route segment config "dynamic" is not compatible with `nextConfig.cacheComponents`. Please remove it.
+next-app:dev:   [90m1 |[0m [36mimport[0m { [33mEmployeesClient[0m } [36mfrom[0m [32m'./client-page'[0m
+next-app:dev:   [90m2 |[0m
+next-app:dev: [31m[1m>[0m [90m3 |[0m [36mexport[0m [36mconst[0m dynamic = [32m'force-dynamic'[0m
+next-app:dev:   [90m  |[0m              [31m[1m^^^^^^^[0m
+next-app:dev:   [90m4 |[0m
+next-app:dev:   [90m5 |[0m [36mexport[0m [36mdefault[0m [36masync[0m [36mfunction[0m [33mEmployeesPage[0m() {
+next-app:dev:   [90m6 |[0m   [36mlet[0m employees = []
+next-app:dev: 
+next-app:dev: Ecmascript file had an error
+next-app:dev: 
+next-app:dev: 
+next-app:dev:  GET /employees 500 in 2.7s (next.js: 2.6s, application-code: 119ms)
+next-app:dev: [browser] Uncaught SyntaxError: Invalid or unexpected token
+next-app:dev: SyntaxError: Invalid or unexpected token
+next-app:dev: [browser] Uncaught Error: ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14
+next-app:dev: Route segment config "dynamic" is not compatible with `nextConfig.cacheComponents`. Please remove it.
+next-app:dev:   1 | import { EmployeesClient } from './client-page'
+next-app:dev:   2 |
+next-app:dev: > 3 | export const dynamic = 'force-dynamic'
+next-app:dev:     |              ^^^^^^^
+next-app:dev:   4 |
+next-app:dev:   5 | export default async function EmployeesPage() {
+next-app:dev:   6 |   let employees = []
+next-app:dev: 
+next-app:dev: Ecmascript file had an error
+next-app:dev: 
+next-app:dev: 
+next-app:dev:     at <unknown> (Error: ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14)
+next-app:dev:     at <unknown> (Error: (./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14)
+next-app:dev: ⨯ ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14
+next-app:dev: Route segment config "dynamic" is not compatible with `nextConfig.cacheComponents`. Please remove it.
+next-app:dev:   [90m1 |[0m [36mimport[0m { [33mEmployeesClient[0m } [36mfrom[0m [32m'./client-page'[0m
+next-app:dev:   [90m2 |[0m
+next-app:dev: [31m[1m>[0m [90m3 |[0m [36mexport[0m [36mconst[0m dynamic = [32m'force-dynamic'[0m
+next-app:dev:   [90m  |[0m              [31m[1m^^^^^^^[0m
+next-app:dev:   [90m4 |[0m
+next-app:dev:   [90m5 |[0m [36mexport[0m [36mdefault[0m [36masync[0m [36mfunction[0m [33mEmployeesPage[0m() {
+next-app:dev:   [90m6 |[0m   [36mlet[0m employees = []
+next-app:dev: 
+next-app:dev: Ecmascript file had an error
+next-app:dev: 
+next-app:dev: 
+next-app:dev:  GET /employees 500 in 81ms (next.js: 71ms, application-code: 11ms)
+next-app:dev: [browser] ⨯ unhandledRejection: Error: Module [next]/entry/page-loader.ts { PAGE => "[project]/Documents/code/demo/node_modules/.pnpm/next@16.2.3_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/app.js [client] (ecmascript)" } [client] (ecmascript) was instantiated because it was required from module [hmr-entry]/hmr-entry.js { ENTRY => "[project]/Documents/code/demo/apps/next-app/pages/_app" }, but the module factory is not available.
+next-app:dev: This is often caused by a stale browser cache, misconfigured Cache-Control headers, or a service worker serving outdated responses.
+next-app:dev: To fix this, make sure your Cache-Control headers allow revalidation of chunks and review your service worker configuration. As an immediate workaround, try hard-reloading the page, clearing the browser cache, or unregistering any service workers.
+tanstack-start:dev: 9:19:26 AM [vite] (client) page reload src/router.tsx
+tanstack-start:dev: 9:19:26 AM [vite] (ssr) page reload src/router.tsx
+tanstack-start:dev: [vite] program reload
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 10ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: 9:19:28 AM [vite] (client) ✨ new dependencies optimized: @tanstack/react-query
+tanstack-start:dev: 9:19:28 AM [vite] (client) ✨ optimized dependencies changed. reloading
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 9ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: 9:19:34 AM [vite] (client) hmr update /src/index.css, /@fs//Users/y/Documents/code/demo/node_modules/.pnpm/tailwindcss@4.2.2/node_modules/tailwindcss/index.css, /@fs//Users/y/Documents/code/demo/packages/ui/src/styles.css, /src/routes/__root.tsx
+tanstack-start:dev: 9:19:34 AM [vite] (ssr) page reload src/routes/__root.tsx
+tanstack-start:dev: [vite] program reload
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 9ms
+tanstack-start:dev: 9:19:34 AM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh (export removed)
+tanstack-start:dev: 9:19:34 AM [vite] (client) page reload src/routes/__root.tsx
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: 9:19:56 AM [vite] (client) page reload src/routeTree.gen.ts
+tanstack-start:dev: 9:19:56 AM [vite] (ssr) page reload src/routeTree.gen.ts
+tanstack-start:dev: [vite] program reload
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 8ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: 9:19:57 AM [vite] (client) Pre-transform error: [vite] The "code" property of ModuleInfo is not supported.
+tanstack-start:dev:   Plugin: tanstack-start-core::server-fn:client
+tanstack-start:dev:   File: /Users/y/Documents/code/demo/apps/tanstack-start/src/routes/dashboard.tsx
+tanstack-start:dev: 9:19:57 AM [vite] Internal server error: [vite] The "code" property of ModuleInfo is not supported.
+tanstack-start:dev:   Plugin: tanstack-start-core::server-fn:client
+tanstack-start:dev:   File: /Users/y/Documents/code/demo/apps/tanstack-start/src/routes/dashboard.tsx
+tanstack-start:dev:       at Object.get (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:28625:10)
+tanstack-start:dev:       at resolveExportsForDeniedSpecifier (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/import-protection-plugin/plugin.js:308:167)
+tanstack-start:dev:       at handleViolation (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/import-protection-plugin/plugin.js:627:51)
+tanstack-start:dev:       at reportOrDeferViolation (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/import-protection-plugin/plugin.js:649:25)
+tanstack-start:dev:       at ResolveIdContext.resolveId (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/import-protection-plugin/plugin.js:825:12)
+tanstack-start:dev:       at async EnvironmentPluginContainer.resolveId (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:28721:19)
+tanstack-start:dev:       at async TransformPluginContext.resolve (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:28933:13)
+tanstack-start:dev:       at async Object.resolveId (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/plugin.js:186:19)
+tanstack-start:dev:       at async StartCompiler.resolveBindingKind (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:586:19)
+tanstack-start:dev:       at async StartCompiler.resolveIdentifierKind (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:529:24)
+tanstack-start:dev:       at async StartCompiler.resolveExprKind (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:611:23)
+tanstack-start:dev:       at async StartCompiler.resolveCalleeKind (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:629:18)
+tanstack-start:dev:       at async StartCompiler.resolveExprKind (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:611:23)
+tanstack-start:dev:       at async file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:443:10
+tanstack-start:dev:       at async Promise.all (index 0)
+tanstack-start:dev:       at async StartCompiler.compile (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/compiler.js:441:28)
+tanstack-start:dev:       at async TransformPluginContext.handler (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+start-plugin-core@1.167.17_@tanstack+react-router@1.168.10_react-dom@19.2.5_react@1_wwst3zmxowpjgo4csfpsn4f6fu/node_modules/@tanstack/start-plugin-core/dist/esm/start-compiler-plugin/plugin.js:196:13)
+tanstack-start:dev:       at async EnvironmentPluginContainer.transform (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:28801:14)
+tanstack-start:dev:       at async loadAndTransform (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:22670:26)
+tanstack-start:dev:       at async viteTransformMiddleware (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:24546:20)
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 2ms
+next-pages:dev:  GET /dashboard 200 in 1686ms (next.js: 1599ms, application-code: 87ms)
+next-app:dev:  GET /dashboard 500 in 1788ms (next.js: 1774ms, application-code: 14ms)
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: TypeError: (0 , __vite_ssr_import_4__.createServerFn) is not a function
+tanstack-start:dev:     at eval (/Users/y/Documents/code/demo/apps/tanstack-start/src/routes/dashboard.tsx:21:28)
+tanstack-start:dev:     at async ESModulesEvaluator.runInlinedModule (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/module-runner.js:913:3)
+tanstack-start:dev:     at async ModuleRunner.directRequest (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/module-runner.js:1146:59)
+tanstack-start:dev:     at async ModuleRunner.cachedRequest (file:///Users/y/Documents/code/demo/node_modules/.pnpm/vite@7.3.2_@types+node@25.6.0_jiti@2.6.1_lightningcss@1.32.0_terser@5.46.1_tsx@4.21.0/node_modules/vite/dist/node/module-runner.js:1053:73)
+tanstack-start:dev:     at async Promise.all (index 0)
+tanstack-start:dev:     at async runLoader (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+router-core@1.168.9/node_modules/@tanstack/router-core/dist/esm/load-matches.js:378:34)
+tanstack-start:dev:     at async handleLoader (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+router-core@1.168.9/node_modules/@tanstack/router-core/dist/esm/load-matches.js:451:60)
+tanstack-start:dev:     at async loadRouteMatch (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+router-core@1.168.9/node_modules/@tanstack/router-core/dist/esm/load-matches.js:484:4)
+tanstack-start:dev:     at async Promise.all (index 1)
+tanstack-start:dev:     at async loadMatches (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+router-core@1.168.9/node_modules/@tanstack/router-core/dist/esm/load-matches.js:531:3)
+tanstack-start:dev:     at async file:///Users/y/Documents/code/demo/node_modules/.pnpm/@tanstack+router-core@1.168.9/node_modules/@tanstack/router-core/dist/esm/router.js:540:7
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+next-app:dev: ⨯ ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14
+next-app:dev: Route segment config "dynamic" is not compatible with `nextConfig.cacheComponents`. Please remove it.
+next-app:dev:   [90m1 |[0m [36mimport[0m { [33mEmployeesClient[0m } [36mfrom[0m [32m'./client-page'[0m
+next-app:dev:   [90m2 |[0m
+next-app:dev: [31m[1m>[0m [90m3 |[0m [36mexport[0m [36mconst[0m dynamic = [32m'force-dynamic'[0m
+next-app:dev:   [90m  |[0m              [31m[1m^^^^^^^[0m
+next-app:dev:   [90m4 |[0m
+next-app:dev:   [90m5 |[0m [36mexport[0m [36mdefault[0m [36masync[0m [36mfunction[0m [33mEmployeesPage[0m() {
+next-app:dev:   [90m6 |[0m   [36mlet[0m employees = []
+next-app:dev: 
+next-app:dev: Ecmascript file had an error
+next-app:dev: 
+next-app:dev: 
+next-app:dev:  GET /employees 500 in 104ms (next.js: 79ms, application-code: 25ms)
+next-app:dev: [browser] Uncaught Error: ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14
+next-app:dev: Route segment config "dynamic" is not compatible with `nextConfig.cacheComponents`. Please remove it.
+next-app:dev:   1 | import { EmployeesClient } from './client-page'
+next-app:dev:   2 |
+next-app:dev: > 3 | export const dynamic = 'force-dynamic'
+next-app:dev:     |              ^^^^^^^
+next-app:dev:   4 |
+next-app:dev:   5 | export default async function EmployeesPage() {
+next-app:dev:   6 |   let employees = []
+next-app:dev: 
+next-app:dev: Ecmascript file had an error
+next-app:dev: 
+next-app:dev: 
+next-app:dev:     at <unknown> (Error: ./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14)
+next-app:dev:     at <unknown> (Error: (./Documents/code/demo/apps/next-app/app/employees/page.tsx:3:14)
+tanstack-start:dev: 9:29:00 AM [vite] (client) hmr update /src/index.css, /@fs//Users/y/Documents/code/demo/node_modules/.pnpm/tailwindcss@4.2.2/node_modules/tailwindcss/index.css, /@fs//Users/y/Documents/code/demo/packages/ui/src/styles.css
+tanstack-start:dev: 9:29:00 AM [vite] (ssr) page reload src/routes/dashboard.tsx
+tanstack-start:dev: [vite] program reload
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+next-pages:dev:  GET /dashboard 200 in 76ms (next.js: 18ms, application-code: 58ms)
+next-app:dev:  GET /dashboard 500 in 34ms (next.js: 18ms, application-code: 16ms)
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 8ms
+next-app:dev: Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev:  GET /employees 200 in 1142ms (next.js: 285ms, application-code: 857ms)
+next-app:dev: 
+next-app:dev: <--- Last few GCs --->
+next-app:dev: 
+next-app:dev: [50051:0x88480c000]  2048618 ms: Scavenge (during sweeping) 8065.4 (8088.3) -> 8058.5 (8093.3) MB, pooled: 0.0 MB, 36.90 / 0.00 ms (average mu = 0.314, current mu = 0.321) allocation failure; 
+next-app:dev: [50051:0x88480c000]  2063182 ms: Mark-Compact (reduce) 8095.9 (8118.8) -> 8020.4 (8051.2) MB, pooled: 0.0 MB, 12466.29 / 111.45 ms (+ 61.9 ms in 12 steps since start of marking, biggest step 8.0 ms, walltime since start of marking 12911 ms) (average mu = 
+next-app:dev: FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+next-app:dev: ----- Native stack trace -----
+next-app:dev: 
+next-app:dev:  1: 0x1070aa7ec node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  2: 0x1073c2cf0 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  3: 0x1073c2ca8 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  4: 0x10756e338 v8::internal::Heap::ShouldOptimizeForLoadTime() const [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  5: 0x1075708c4 v8::internal::Heap::OldGenerationConsumedBytes() const [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  6: 0x10757076c v8::internal::Heap::RecomputeLimits(v8::internal::GarbageCollector, v8::base::TimeTicks) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  7: 0x10757dd1c v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags, v8::internal::PerformHeapLimitCheck)::$_1::operator()() const [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  8: 0x10757d9c0 void heap::base::Stack::SetMarkerAndCallbackImpl<v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags, v8::internal::PerformHeapLimitCheck)::$_1>(heap::base::Stack*, void*, void const*) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev:  9: 0x107b92c74 PushAllRegistersAndIterateStack [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 10: 0x10756cab8 v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags, v8::internal::PerformHeapLimitCheck) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 11: 0x1074fc880 v8::internal::StackGuard::HandleInterrupts(v8::internal::StackGuard::InterruptLevel) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 12: 0x107856c44 v8::internal::Runtime_StackGuardWithGap(int, unsigned long*, v8::internal::Isolate*) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 13: 0x106ec5734 Builtins_CEntry_Return1_ArgvOnStack_NoBuiltinExit [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 14: 0x1290f94a4 
+next-app:dev: 15: 0x106e2296c Builtins_JSEntryTrampoline [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 16: 0x106e22610 Builtins_JSEntry [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 17: 0x1074d92a0 v8::internal::(anonymous namespace)::Invoke(v8::internal::Isolate*, v8::internal::(anonymous namespace)::InvokeParams const&) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 18: 0x1074d8c84 v8::internal::Execution::Call(v8::internal::Isolate*, v8::internal::DirectHandle<v8::internal::Object>, v8::internal::DirectHandle<v8::internal::Object>, v8::base::Vector<v8::internal::DirectHandle<v8::internal::Object> const>) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 19: 0x1080e7bcc v8::Function::Call(v8::Isolate*, v8::Local<v8::Context>, v8::Local<v8::Value>, int, v8::Local<v8::Value>*) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 20: 0x10706bbec napi_call_function [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 21: 0x1419ba9c8 napi_register_module_v1 [/Users/y/Documents/code/demo/node_modules/.pnpm/@next+swc-darwin-arm64@16.2.3/node_modules/@next/swc-darwin-arm64/next-swc.darwin-arm64.node]
+next-app:dev: 22: 0x1070816b0 v8impl::(anonymous namespace)::ThreadSafeFunction::AsyncCb(uv_async_s*) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 23: 0x102cda3cc uv__async_io [/opt/homebrew/Cellar/libuv/1.52.1/lib/libuv.1.0.0.dylib]
+next-app:dev: 24: 0x102ce91b0 uv__io_poll [/opt/homebrew/Cellar/libuv/1.52.1/lib/libuv.1.0.0.dylib]
+next-app:dev: 25: 0x102cdab64 uv_run [/opt/homebrew/Cellar/libuv/1.52.1/lib/libuv.1.0.0.dylib]
+next-app:dev: 26: 0x107004dfc node::SpinEventLoopInternal(node::Environment*) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 27: 0x1070d8e64 node::NodeMainInstance::Run(node::ExitCode*, node::Environment*) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 28: 0x1070d8b98 node::NodeMainInstance::Run() [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 29: 0x10707ccd0 node::Start(int, char**) [/opt/homebrew/Cellar/node/25.8.2/lib/libnode.141.dylib]
+next-app:dev: 30: 0x180603da4 start [/usr/lib/dyld]
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 15ms
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 200 in 236ms (next.js: 53ms, application-code: 184ms)
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 8ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 3ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: 10:27:44 AM [vite] (client) hmr update /src/index.css, /@fs//Users/y/Documents/code/demo/node_modules/.pnpm/tailwindcss@4.2.2/node_modules/tailwindcss/index.css, /@fs//Users/y/Documents/code/demo/packages/ui/src/styles.css, /src/routes/dashboard.tsx, /src/routes/dashboard.tsx?tsr-split=component
+tanstack-start:dev: 10:27:44 AM [vite] (ssr) page reload src/routes/dashboard.tsx
+tanstack-start:dev: [vite] program reload
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 2ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+next-pages:dev:  GET /dashboard 200 in 44ms (next.js: 8ms, application-code: 37ms)
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+next-pages:dev:  GET /dashboard 200 in 38ms (next.js: 3ms, application-code: 34ms)
+next-pages:dev: [?25h
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 8ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 3ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 2ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 9ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 22ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 12ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 3ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- POST /api/stats/refresh
+@repo/mock-server:dev: --> POST /api/stats/refresh [32m200[0m 13ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- POST /api/stats/refresh
+@repo/mock-server:dev: --> POST /api/stats/refresh [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 2ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 2ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 11ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 8ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 16ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 9ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 8ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 10ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 12ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 5ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 12ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity
+@repo/mock-server:dev: --> GET /api/stats/user-activity [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 10ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 10ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 8ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 2ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 2ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 3ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 1ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/total-visits
+@repo/mock-server:dev: --> GET /api/stats/total-visits [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 9ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 3ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 6ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: <-- GET /api/stats/user-activity?userId=anonymous
+@repo/mock-server:dev: --> GET /api/stats/user-activity?userId=anonymous [32m200[0m 0ms
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 4ms
+@repo/mock-server:dev: 1:55:07 PM [tsx] Previous process hasn't exited yet. Force killing...
+ ELIFECYCLE  Command failed.
+@repo/mock-server:dev:  ELIFECYCLE  Command failed with exit code 130.
+ ERROR  run failed: command  exited (1)

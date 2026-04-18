@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useTransition, useCallback, useMemo } from 'react'
 import { createFileRoute, Link, useRouterState } from '@tanstack/react-router'
 import { AppLayout, EmployeeList, EmployeeForm, type EmployeeListItem, type EmployeeFormData } from '@repo/ui'
 
@@ -29,35 +29,36 @@ const initialFormData: EmployeeFormData = {
 function EmployeesPage() {
   const { employees } = Route.useLoaderData()
   const routerState = useRouterState()
+  const [isPending, startTransition] = useTransition()
   
-  // THE CRITICAL ANTI-PATTERN: State for BOTH components lifted to parent.
-  // Typing in EmployeeForm or search triggers a re-render of the massive list.
+  // Parent now only manages selection and search query
   const [selectedId, setSelectedId] = useState<string>('')
-  const [formData, setFormData] = useState<EmployeeFormData>(initialFormData)
   const [searchQuery, setSearchQuery] = useState('')
 
-  const handleFormChange = (field: keyof EmployeeFormData, value: string) => {
-    setFormData(prev => ({ ...prev, [field]: value }))
+  // Removed manual memoization for Stage 3
+  const handleSearchChange = (value: string) => {
+    setSearchQuery(value)
   }
 
   const handleSelect = (id: string) => {
-    setSelectedId(id)
-    const emp = employees.find(e => e.id === id)
-    if (emp) {
-      setFormData({
-        firstName: emp.firstName,
-        lastName: emp.lastName,
-        email: emp.email,
-        department: emp.department,
-        title: emp.title,
-        salary: '100000', // Mock data
-      })
-    }
+    startTransition(() => {
+      setSelectedId(id)
+    })
   }
 
   const filteredEmployees = employees.filter(emp => 
     `${emp.firstName} ${emp.lastName}`.toLowerCase().includes(searchQuery.toLowerCase())
   )
+
+  const emp = employees.find(e => e.id === selectedId)
+  const selectedEmployeeData = emp ? {
+    firstName: emp.firstName,
+    lastName: emp.lastName,
+    email: emp.email,
+    department: emp.department,
+    title: emp.title,
+    salary: '100000',
+  } : initialFormData
 
   return (
     <AppLayout 
@@ -73,12 +74,22 @@ function EmployeesPage() {
             selectedId={selectedId} 
             onSelect={handleSelect}
             searchQuery={searchQuery}
-            onSearchChange={setSearchQuery}
+            onSearchChange={handleSearchChange}
           />
         </div>
-        <div className="w-1/2 flex flex-col">
+        <div className="w-1/2 flex flex-col relative">
           <h2 className="text-xl font-bold mb-4">Edit Employee</h2>
-          <EmployeeForm data={formData} onChange={handleFormChange} />
+          {isPending && (
+            <div className="absolute inset-0 bg-background/50 z-10 flex items-center justify-center">
+              <span className="text-sm font-medium animate-pulse">Switching...</span>
+            </div>
+          )}
+          {/* Using key={selectedId} to reset form state when selection changes */}
+          <EmployeeForm 
+            key={selectedId} 
+            initialData={selectedEmployeeData} 
+            onSubmit={(data) => console.log('Saving...', data)} 
+          />
         </div>
       </div>
     </AppLayout>

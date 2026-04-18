@@ -1,5 +1,6 @@
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import {
-  createRootRoute,
+  createRootRouteWithContext,
   Outlet,
   ScrollRestoration,
   HeadContent,
@@ -8,18 +9,26 @@ import {
 import { PerfOverlay } from '@repo/ui'
 import '../index.css'
 
-export const Route = createRootRoute({
+interface RouterContext {
+  queryClient: QueryClient
+}
+
+export const Route = createRootRouteWithContext<RouterContext>()({
   component: RootLayout,
 })
 
 function RootLayout() {
+  const { queryClient } = Route.useRouteContext()
+  
   return (
     <html lang="en">
       <head>
         <HeadContent />
       </head>
       <body>
-        <Outlet />
+        <QueryClientProvider client={queryClient}>
+          <Outlet />
+        </QueryClientProvider>
         <PerfOverlay showOverlay={process.env.NODE_ENV === 'development'} />
         <ScrollRestoration />
         <Scripts />

@@ -1,0 +1,554 @@
+
+> framework-comparison@ dev /Users/y/Documents/code/demo
+> turbo dev
+
+• turbo 2.9.6
+
+   • Packages in scope: @repo/config-eslint, @repo/config-typescript, @repo/mock-server, @repo/perf-utils, @repo/ui, next-app, next-pages, tanstack-start
+   • Running dev in 8 packages
+   • Remote caching disabled
+
+next-app:dev: cache bypass, force executing 9f5b018d07bd6f48
+next-pages:dev: cache bypass, force executing a3810de023f9c100
+tanstack-start:dev: cache bypass, force executing 76282d1843cedb0e
+@repo/mock-server:dev: cache bypass, force executing d7bbea3a97f19de5
+@repo/mock-server:dev: 
+@repo/mock-server:dev: > @repo/mock-server@0.1.0 dev /Users/y/Documents/code/demo/packages/mock-server
+@repo/mock-server:dev: > tsx watch src/index.ts
+@repo/mock-server:dev: 
+next-app:dev: 
+next-app:dev: > next-app@0.1.0 dev /Users/y/Documents/code/demo/apps/next-app
+next-app:dev: > next dev --port 3002
+next-app:dev: 
+next-pages:dev: 
+next-pages:dev: > next-pages@0.1.0 dev /Users/y/Documents/code/demo/apps/next-pages
+next-pages:dev: > next dev --port 3001
+next-pages:dev: 
+tanstack-start:dev: 
+tanstack-start:dev: > tanstack-start@0.1.0 dev /Users/y/Documents/code/demo/apps/tanstack-start
+tanstack-start:dev: > vite dev --port 3003
+tanstack-start:dev: 
+next-pages:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-pages:dev: - Local:         http://localhost:3001
+next-pages:dev: - Network:       http://192.168.0.103:3001
+next-pages:dev: ✓ Ready in 513ms
+next-app:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-app:dev: - Local:         http://localhost:3002
+next-app:dev: - Network:       http://192.168.0.103:3002
+next-app:dev: ✓ Ready in 514ms
+@repo/mock-server:dev: 
+@repo/mock-server:dev: 🚀 Mock API server running at http://localhost:4000
+@repo/mock-server:dev: 
+@repo/mock-server:dev:   Endpoints:
+@repo/mock-server:dev:     GET  http://localhost:4000/api/employees
+@repo/mock-server:dev:     GET  http://localhost:4000/api/employees/:id
+@repo/mock-server:dev:     PUT  http://localhost:4000/api/employees/:id
+@repo/mock-server:dev:     GET  http://localhost:4000/api/stats/total-visits
+@repo/mock-server:dev:     GET  http://localhost:4000/api/stats/user-activity
+@repo/mock-server:dev:     POST http://localhost:4000/api/stats/refresh
+@repo/mock-server:dev: 
+@repo/mock-server:dev:   Options:
+@repo/mock-server:dev:     ?delay=<ms>  Add artificial delay to any GET endpoint
+@repo/mock-server:dev: 
+@repo/mock-server:dev: node:events:486
+@repo/mock-server:dev:       throw er; // Unhandled 'error' event
+@repo/mock-server:dev:       ^
+@repo/mock-server:dev: 
+@repo/mock-server:dev: Error: listen EADDRINUSE: address already in use :::4000
+@repo/mock-server:dev:     at Server.setupListenHandle [as _listen2] (node:net:2008:16)
+@repo/mock-server:dev:     at listenInCluster (node:net:2065:12)
+@repo/mock-server:dev:     at Server.listen (node:net:2170:7)
+@repo/mock-server:dev:     at serve (file:///Users/y/Documents/code/demo/node_modules/.pnpm/@hono+node-server@1.19.13_hono@4.12.12/node_modules/@hono/node-server/dist/index.mjs:629:10)
+@repo/mock-server:dev:     at <anonymous> (/Users/y/Documents/code/demo/packages/mock-server/src/index.ts:53:1)
+@repo/mock-server:dev:     at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+@repo/mock-server:dev:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:639:26)
+@repo/mock-server:dev:     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+@repo/mock-server:dev: Emitted 'error' event on Server instance at:
+@repo/mock-server:dev:     at emitErrorNT (node:net:2044:8)
+@repo/mock-server:dev:     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+@repo/mock-server:dev:   code: 'EADDRINUSE',
+@repo/mock-server:dev:   errno: -48,
+@repo/mock-server:dev:   syscall: 'listen',
+@repo/mock-server:dev:   address: '::',
+@repo/mock-server:dev:   port: 4000
+@repo/mock-server:dev: }
+@repo/mock-server:dev: 
+@repo/mock-server:dev: Node.js v25.8.2
+next-pages:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-pages:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-pages:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-pages:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-pages:dev:  Detected additional lockfiles: 
+next-pages:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-pages:dev: 
+next-app:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-app:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-app:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-app:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-app:dev:  Detected additional lockfiles: 
+next-app:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-app:dev: 
+tanstack-start:dev: Port 3003 is in use, trying another one...
+tanstack-start:dev: 
+tanstack-start:dev:   VITE v7.3.2  ready in 1310 ms
+tanstack-start:dev: 
+tanstack-start:dev:   ➜  Local:   http://localhost:3004/
+tanstack-start:dev:   ➜  Network: use --host to expose
+next-pages:dev: 
+next-app:dev: - Cache Components enabled
+next-app:dev: 
+next-pages:dev:  GET /dashboard 200 in 446ms (next.js: 320ms, application-code: 126ms)
+next-app:dev: Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 |
+next-app:dev: Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats')
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 1569ms (next.js: 192ms, application-code: 1377ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 184ms (next.js: 7ms, application-code: 177ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 180ms (next.js: 7ms, application-code: 174ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 163ms (next.js: 2ms, application-code: 161ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 213ms (next.js: 23ms, application-code: 190ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 177ms (next.js: 6ms, application-code: 170ms)
+next-pages:dev:  GET /dashboard 200 in 72ms (next.js: 13ms, application-code: 60ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 245ms (next.js: 11ms, application-code: 234ms)
+next-pages:dev:  GET /dashboard 200 in 54ms (next.js: 3ms, application-code: 51ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 183ms (next.js: 3ms, application-code: 180ms)
+next-pages:dev:  GET /dashboard 200 in 60ms (next.js: 8ms, application-code: 52ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 230ms (next.js: 8ms, application-code: 221ms)
+next-pages:dev:  GET /dashboard 200 in 47ms (next.js: 5ms, application-code: 42ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 194ms (next.js: 4ms, application-code: 190ms)
+next-pages:dev: Warning: data for page "/employees" is 1.36 MB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+next-pages:dev: See more info here: https://nextjs.org/docs/messages/large-page-data
+next-pages:dev:  GET /employees 304 in 313ms (next.js: 149ms, application-code: 165ms)
+next-app:dev: Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev:  GET /employees 200 in 1075ms (next.js: 252ms, application-code: 823ms)
+next-app:dev: [browser] Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev:  GET / 200 in 169ms (next.js: 139ms, application-code: 30ms)
+next-app:dev:  GET /employees 200 in 142ms (next.js: 3ms, application-code: 139ms)
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  GET /dashboard 200 in 282ms (next.js: 10ms, application-code: 273ms)
+next-pages:dev:  GET /_next/data/development/dashboard.json 200 in 18ms (next.js: 6ms, application-code: 13ms)
+next-app:dev:  POST /dashboard 200 in 42ms (next.js: 3ms, application-code: 39ms)
+next-app:dev:   └─ ƒ refreshDashboardData() in 26ms app/dashboard/actions.ts
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheLife` was recently stabilized and should be imported as `cacheLife`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:7:12)
+next-app:dev:    5 |   'use cache'
+next-app:dev:    6 |   // cacheLife 'hours' is a built-in profile in Next.js 16
+next-app:dev: >  7 |   cacheLife('hours')
+next-app:dev:      |            ^
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev:    9 |   cacheTag('visit-stats')
+next-app:dev:   10 | {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev: [0m[7m Cache [0m Error: `unstable_cacheTag` was recently stabilized and should be imported as `cacheTag`. The `unstable` prefixed form will be removed in a future version of Next.js.
+next-app:dev:     at getVisitStats (app/dashboard/block-a.tsx:9:11)
+next-app:dev:    7 |   cacheLife('hours')
+next-app:dev:    8 |   // We tag this function's result so we can purge it manually
+next-app:dev: >  9 |   cacheTag('visit-stats')
+next-app:dev:      |           ^
+next-app:dev:   10 |
+next-app:dev:   11 |   const res = await fetch('http://localhost:4000/api/stats/total-visits')
+next-app:dev:   12 |   if (!res.ok) throw new Error('Failed to fetch visit stats') {
+next-app:dev:   environmentName: 'Cache'
+next-app:dev: }
+next-app:dev:  POST /dashboard 200 in 84ms (next.js: 64ms, application-code: 20ms)
+next-app:dev:   └─ ƒ refreshDashboardData() in 13ms app/dashboard/actions.ts
+next-app:dev:  GET /dashboard 200 in 3.9s (next.js: 1832µs, application-code: 3.9s)
+next-app:dev:  GET /dashboard 200 in 202ms (next.js: 4ms, application-code: 197ms)
+next-app:dev: 
+next-app:dev: Could not open block-a.tsx in the editor.
+next-app:dev: 
+next-app:dev: To set up the editor integration, add something like REACT_EDITOR=atom to the .env.local file in your project folder and restart the development server.
+next-app:dev: 
+next-app:dev:  GET /dashboard 200 in 372ms (next.js: 10ms, application-code: 362ms)
+next-app:dev: Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev: [browser] Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev:  GET /employees 200 in 314ms (next.js: 2ms, application-code: 311ms)
+next-app:dev: Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev: [browser] Error: Route "/employees": Uncached data or `connection()` was accessed outside of `<Suspense>`. This delays the entire page from rendering, resulting in a slow user experience. Learn more: https://nextjs.org/docs/messages/blocking-route
+next-app:dev:     at EmployeesPage (app/employees/page.tsx:6:23)
+next-app:dev:   4 |   let employees = []
+next-app:dev:   5 |   try {
+next-app:dev: > 6 |     const res = await fetch('http://localhost:4000/api/employees', { cache: 'no-store' })
+next-app:dev:     |                       ^
+next-app:dev:   7 |     const json = await res.json()
+next-app:dev:   8 |     employees = json.data || []
+next-app:dev:   9 |   } catch (error) {
+next-app:dev:  GET /employees 200 in 393ms (next.js: 13ms, application-code: 380ms)
+next-app:dev:  GET / 200 in 22ms (next.js: 4ms, application-code: 18ms)
+next-app:dev: 
+next-app:dev: thread 'tokio-runtime-worker' (3148682) panicked at turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:197:17:
+next-app:dev: Failed to restore task data (corrupted database or bug): Meta for TaskId 465256)
+next-app:dev: 
+next-app:dev: Caused by:
+next-app:dev:     0: Looking up task storage for TaskId 465256 from database failed
+next-app:dev:     1: Unable to open static sorted file referenced from 00000335.meta
+next-app:dev:     2: Unable to open static sorted file 00000331.sst
+next-app:dev:     3: Failed to open SST file /Users/y/Documents/code/demo/apps/next-app/.next/dev/cache/turbopack/c573e8c4f/00000331.sst
+next-app:dev:     4: No such file or directory (os error 2)
+next-app:dev: note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+next-app:dev: ⨯ Error: ENOENT: no such file or directory, open '/Users/y/Documents/code/demo/apps/next-app/.next/dev/server/app/employees/page/build-manifest.json'
+next-app:dev:     at ignore-listed frames {
+next-app:dev:   errno: -2,
+next-app:dev:   code: 'ENOENT',
+next-app:dev:   syscall: 'open',
+next-app:dev:   path: '/Users/y/Documents/code/demo/apps/next-app/.next/dev/server/app/employees/page/build-manifest.json'
+next-app:dev: }
+next-app:dev: 
+next-app:dev: thread 'tokio-runtime-worker' (3156740) panicked at turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:225:17:
+next-app:dev: Failed to restore task data (corrupted database or bug): Data for batch of 4 tasks
+next-app:dev: 
+next-app:dev: Caused by:
+next-app:dev:     0: Looking up typed data for 4 tasks from database failed
+next-app:dev:     1: Unable to open static sorted file referenced from 00001375.meta
+next-app:dev:     2: Unable to open static sorted file 00001371.sst
+next-app:dev:     3: Failed to open SST file /Users/y/Documents/code/demo/apps/next-app/.next/dev/cache/turbopack/c573e8c4f/00001371.sst
+next-app:dev:     4: No such file or directory (os error 2)
+next-app:dev: 
+next-app:dev: thread 'tokio-runtime-worker' (3148696) panicked at turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:225:17:
+next-app:dev: Failed to restore task data (corrupted database or bug): Data for batch of 2 tasks
+next-app:dev: 
+next-app:dev: Caused by:
+next-app:dev:     0: Looking up typed data for 2 tasks from database failed
+next-app:dev:     1: Unable to open static sorted file referenced from 00001303.meta
+next-app:dev:     2: Unable to open static sorted file 00001301.sst
+next-app:dev:     3: Failed to open SST file /Users/y/Documents/code/demo/apps/next-app/.next/dev/cache/turbopack/c573e8c4f/00001301.sst
+next-app:dev:     4: No such file or directory (os error 2)
+next-app:dev: [?25h
+next-pages:dev:  GET /dashboard 200 in 57ms (next.js: 13ms, application-code: 45ms)
+next-pages:dev:  GET /dashboard 200 in 63ms (next.js: 19ms, application-code: 44ms)
+next-pages:dev:  GET /dashboard 200 in 48ms (next.js: 7ms, application-code: 41ms)
+next-pages:dev:  GET /dashboard 200 in 40ms (next.js: 3ms, application-code: 37ms)
+next-pages:dev:  GET /dashboard 200 in 56ms (next.js: 10ms, application-code: 46ms)
+next-pages:dev:  GET /_next/data/development/employees.json 200 in 88ms (next.js: 4ms, application-code: 84ms)
+next-pages:dev:  GET /_next/data/development/employees.json 200 in 74ms (next.js: 8ms, application-code: 66ms)
+next-pages:dev:  GET / 200 in 51ms (next.js: 35ms, application-code: 16ms)
+next-pages:dev:  GET /_next/data/development/dashboard.json 200 in 10ms (next.js: 3ms, application-code: 7ms)
+next-pages:dev:  GET /dashboard 200 in 63ms (next.js: 19ms, application-code: 44ms)
+next-pages:dev:  GET /dashboard 200 in 54ms (next.js: 6ms, application-code: 48ms)
+next-pages:dev:  GET /_next/data/development/employees.json 200 in 149ms (next.js: 13ms, application-code: 136ms)
+next-pages:dev:  GET /_next/data/development/dashboard.json 200 in 19ms (next.js: 10ms, application-code: 10ms)
+next-pages:dev:  GET /dashboard 200 in 51ms (next.js: 5ms, application-code: 47ms)
+next-pages:dev:  GET /dashboard 200 in 46ms (next.js: 7ms, application-code: 39ms)
+next-pages:dev:  GET / 200 in 31ms (next.js: 7ms, application-code: 24ms)
+next-pages:dev: [?25h
+ ELIFECYCLE  Command failed.
+@repo/mock-server:dev:  ELIFECYCLE  Command failed with exit code 2.
+ ERROR  run failed: command  exited (1)

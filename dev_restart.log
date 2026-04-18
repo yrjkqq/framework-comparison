@@ -1,0 +1,129 @@
+
+> framework-comparison@ dev:all /Users/y/Documents/code/demo
+> turbo dev --parallel
+
+ WARNING  --parallel is deprecated and will be removed in a future major version. Instead, define task behavior in your turbo.json task definitions using `persistent` and `with`.
+• turbo 2.9.6
+
+   • Packages in scope: @repo/config-eslint, @repo/config-typescript, @repo/mock-server, @repo/perf-utils, @repo/ui, next-app, next-pages, tanstack-start
+   • Running dev in 8 packages
+   • Remote caching disabled
+
+next-app:dev: cache bypass, force executing 6d7565f44b639452
+tanstack-start:dev: cache bypass, force executing 7cd40b9fd5a79656
+@repo/mock-server:dev: cache bypass, force executing d7bbea3a97f19de5
+next-pages:dev: cache bypass, force executing 153212e024fa91a0
+next-app:dev: 
+next-app:dev: > next-app@0.1.0 dev /Users/y/Documents/code/demo/apps/next-app
+next-app:dev: > next dev --port 3002
+next-app:dev: 
+@repo/mock-server:dev: 
+@repo/mock-server:dev: > @repo/mock-server@0.1.0 dev /Users/y/Documents/code/demo/packages/mock-server
+@repo/mock-server:dev: > tsx watch src/index.ts
+@repo/mock-server:dev: 
+next-pages:dev: 
+next-pages:dev: > next-pages@0.1.0 dev /Users/y/Documents/code/demo/apps/next-pages
+next-pages:dev: > next dev --port 3001
+next-pages:dev: 
+tanstack-start:dev: 
+tanstack-start:dev: > tanstack-start@0.1.0 dev /Users/y/Documents/code/demo/apps/tanstack-start
+tanstack-start:dev: > vite dev --port 3003
+tanstack-start:dev: 
+next-app:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-app:dev: - Local:         http://localhost:3002
+next-app:dev: - Network:       http://192.168.0.103:3002
+next-app:dev: ✓ Ready in 306ms
+next-app:dev: ⚠ Invalid next.config.ts options detected: 
+next-app:dev: ⚠     Unrecognized key(s) in object: 'reactCompiler' at "experimental"
+next-app:dev: ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+next-app:dev: ⚠ `experimental.reactCompiler` has been moved to `reactCompiler`. Please update your next.config.ts file accordingly.
+next-app:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-app:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-app:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-app:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-app:dev:  Detected additional lockfiles: 
+next-app:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-app:dev: 
+@repo/mock-server:dev: 
+@repo/mock-server:dev: 🚀 Mock API server running at http://localhost:4000
+@repo/mock-server:dev: 
+@repo/mock-server:dev:   Endpoints:
+@repo/mock-server:dev:     GET  http://localhost:4000/api/employees
+@repo/mock-server:dev:     GET  http://localhost:4000/api/employees/:id
+@repo/mock-server:dev:     PUT  http://localhost:4000/api/employees/:id
+@repo/mock-server:dev:     GET  http://localhost:4000/api/stats/total-visits
+@repo/mock-server:dev:     GET  http://localhost:4000/api/stats/user-activity
+@repo/mock-server:dev:     POST http://localhost:4000/api/stats/refresh
+@repo/mock-server:dev: 
+@repo/mock-server:dev:   Options:
+@repo/mock-server:dev:     ?delay=<ms>  Add artificial delay to any GET endpoint
+@repo/mock-server:dev: 
+next-app:dev: - Experiments (use with caution):
+next-app:dev:   ? reactCompiler (invalid experimental key)
+next-app:dev: 
+next-pages:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-pages:dev: - Local:         http://localhost:3001
+next-pages:dev: - Network:       http://192.168.0.103:3001
+next-pages:dev: ✓ Ready in 715ms
+next-pages:dev: ⚠ Invalid next.config.ts options detected: 
+next-pages:dev: ⚠     Unrecognized key(s) in object: 'reactCompiler' at "experimental"
+next-pages:dev: ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+next-pages:dev: ⚠ `experimental.reactCompiler` has been moved to `reactCompiler`. Please update your next.config.ts file accordingly.
+next-pages:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-pages:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-pages:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-pages:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-pages:dev:  Detected additional lockfiles: 
+next-pages:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-pages:dev: 
+next-pages:dev: - Experiments (use with caution):
+next-pages:dev:   ? reactCompiler (invalid experimental key)
+next-pages:dev: 
+tanstack-start:dev: 3:28:53 PM [vite] (client) Re-optimizing dependencies because lockfile has changed
+tanstack-start:dev: 
+tanstack-start:dev:   VITE v7.3.2  ready in 3124 ms
+tanstack-start:dev: 
+tanstack-start:dev:   ➜  Local:   http://localhost:3003/
+tanstack-start:dev:   ➜  Network: use --host to expose
+tanstack-start:dev: [vite] connected.
+@repo/mock-server:dev: <-- GET /api/employees
+@repo/mock-server:dev: --> GET /api/employees [32m200[0m 7ms
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+tanstack-start:dev: Warning: A notFoundError was encountered on the route with ID "__root__", but a notFoundComponent option was not configured, nor was a router level defaultNotFoundComponent configured. Consider configuring at least one of these to avoid TanStack Router's overly generic defaultNotFoundComponent (<p>Not Found</p>)
+tanstack-start:dev: The ScrollRestoration component is deprecated. Use createRouter's `scrollRestoration` option instead.
+next-app:dev: ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+next-app:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-app:dev: - Local:         http://localhost:3002
+next-app:dev: - Network:       http://192.168.0.103:3002
+next-app:dev: ✓ Ready in 291ms
+next-app:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-app:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-app:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-app:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-app:dev:  Detected additional lockfiles: 
+next-app:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-app:dev: 
+next-app:dev: 
+next-pages:dev: ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+next-pages:dev: ▲ Next.js 16.2.3 (Turbopack)
+next-pages:dev: - Local:         http://localhost:3001
+next-pages:dev: - Network:       http://192.168.0.103:3001
+next-pages:dev: ✓ Ready in 214ms
+next-pages:dev: ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+next-pages:dev:  We detected multiple lockfiles and selected the directory of /Users/y/package-lock.json as the root directory.
+next-pages:dev:  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+next-pages:dev:    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+next-pages:dev:  Detected additional lockfiles: 
+next-pages:dev:    * /Users/y/Documents/code/demo/pnpm-workspace.yaml
+next-pages:dev: 
+next-pages:dev: 
+@repo/mock-server:dev: 3:29:48 PM [tsx] Previous process hasn't exited yet. Force killing...
+ ERROR  tanstack-start#dev: command (/Users/y/Documents/code/demo/apps/tanstack-start) /Users/y/Library/pnpm/.tools/pnpm/9.15.4/bin/pnpm run dev exited (137)
+
+ Tasks:    0 successful, 4 total
+Cached:    0 cached, 4 total
+  Time:    1m1.091s 
+Failed:    tanstack-start#dev
+
+ ERROR  run failed: command  exited (137)
+ ELIFECYCLE  Command failed with exit code 137.

@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Mock API Server",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev:mock"],
+      "port": 4000
+    },
+    {
+      "name": "Next.js Pages (next-pages)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev:pages"],
+      "port": 3001
+    },
+    {
+      "name": "Next.js App Router (next-app)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev:app"],
+      "port": 3002
+    },
+    {
+      "name": "TanStack Start",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev:tanstack"],
+      "port": 3003
+    }
+  ]
+}
